@@ -11,7 +11,7 @@ For the last three years I've worked on performance validation for data-centre n
 |---|---|---|
 | [E-commerce Sales Analysis](https://github.com/devangisingh/ecommerce-sales-analysis) | 96K real orders: growth stalled in 2018, late deliveries cut reviews from 4.3 to 1.7 stars, only 3% of customers order twice | Python, SQL, Excel, Power BI |
 | [Financial Operations Analytics in SQL](https://github.com/devangisingh/financial-operations-postgresql) | Messy billing exports cleaned and reconciled to the cent, then revenue, churn, cohort and pricing analysis | PostgreSQL |
-| [Semiconductor Yield Analysis](https://github.com/devangisingh/semiconductor-yield-analysis) | Real fab data: why units fail at line test and a tighter operating window with a rupee business case | SQL, pandas, Excel, Power BI |
+| [Semiconductor Yield Analysis](https://github.com/devangisingh/semiconductor-yield-analysis) | Real fab data: why units fail at line test and a tighter operating window with a rupee business case | SQL, pandas, Excel |
 | [400G NIC Performance Validation](https://github.com/devangisingh/nic-400g-performance-analysis) | My day job rebuilt on simulated data: log parsing and build-over-build regression checks | Bash, pandas, Excel |
 
 All projects, with more detail: [data-analytics-portfolio](https://github.com/devangisingh/data-analytics-portfolio)
