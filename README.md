@@ -1,29 +1,25 @@
-- 👋 Hi there, I’m @DevangiSingh
-- 🏢 Performance Data Analyst
-- 👩‍🎓 Alumnus @Indian Institute of Management Trichy
-- 🔍 Data Analyst Enthusiast | Insight Explorer
+## Hi, I'm Devangi Singh
 
-## 🌟 About Me
-I'm a passionate data analyst with a keen eye for detail and a drive to uncover actionable insights from data. With a strong background in engineering and a deep understanding of data analysis techniques, I strive to make data-driven decisions that drive success.
+**Performance data analyst at L&T Technology Services, moving into business analytics.**
+Post Graduate Certification in Business Analytics and Applications, IIM Tiruchirappalli · B.E. Computer Science and Engineering, G.H. Raisoni College of Engineering, Nagpur
 
-## 🛠 Skills & Tools
-- Programming Languages: C++, Python
-- Domain: Pandas, Matplotlib, Seaborn, Microsoft Power BI, Microsoft Excel, Exploratory Data Analysis (EDA)
-- Databases: SQL
-- Other Tools: Jupyter Notebook, Git, Google Collab
+For the last three years I've worked on performance validation for data-centre network adapters: collecting test results, cleaning them, finding what changed from build to build and explaining it to the client. I'm now looking for **data analyst roles in semiconductors, analytics and consulting, in India**.
 
-## 🎓 Education
-- Post-Graduation Certification in Business Analytics & Applications from IIM Trichy
-- B.E in Computer Science & Engineer from G.H. Raisoni College of Engineering, Nagpur
+### Featured projects
 
-## 🌐 Connect with Me
-- [LinkedIn](www.linkedin.com/in/devangi-singh-b53743181)
-- [Email](devangibsingh@gmail.com)
+| Project | What it shows | Tools |
+|---|---|---|
+| [E-commerce Sales Analysis](https://github.com/devangisingh/ecommerce-sales-analysis) | 96K real orders: growth stalled in 2018, late deliveries cut reviews from 4.3 to 1.7 stars, only 3% of customers order twice | Python, SQL, Excel, Power BI |
+| [Financial Operations Analytics in SQL](https://github.com/devangisingh/financial-operations-postgresql) | Messy billing exports cleaned and reconciled to the cent, then revenue, churn, cohort and pricing analysis | PostgreSQL |
+| [Semiconductor Yield Analysis](https://github.com/devangisingh/semiconductor-yield-analysis) | Real fab data: why units fail at line test and a tighter operating window with a rupee business case | SQL, pandas, Excel, Power BI |
+| [400G NIC Performance Validation](https://github.com/devangisingh/nic-400g-performance-analysis) | My day job rebuilt on simulated data: log parsing and build-over-build regression checks | Bash, pandas, Excel |
 
-## 🚀 Goals
-I'm constantly learning and exploring new techniques and tools in the data analysis field. My goal is to contribute to projects that leverage data to drive meaningful change and innovation.
+All projects, with more detail: [data-analytics-portfolio](https://github.com/devangisingh/data-analytics-portfolio)
 
-<!---
-devangisingh/devangisingh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Skills
+
+**SQL** (joins, CTEs, window functions) · **Python** (pandas, NumPy, Matplotlib) · **Power BI** (data modelling, DAX) · **Excel** (pivot tables, SUMIFS, lookups, dashboards) · Bash and Linux
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/devangi-singh-b53743181) · [Email](mailto:devangibsingh@gmail.com)
